@@ -1,0 +1,14 @@
+numpy
+scipy
+pandas
+matplotlib
+networkx
+pyomo
+ortools
+cvxpy
+pulp
+deap
+nevergrad
+optuna
+jupyter
+notebook
